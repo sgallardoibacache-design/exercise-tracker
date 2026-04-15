@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exercise Tracker</title>
+  </head>
+  <body>
+    <h1>Exercise Tracker</h1>
+
+    <h2>Create a New User</h2>
+    <form action="/api/users" method="post">
+      <input type="text" name="username" placeholder="username" required />
+      <button type="submit">Create User</button>
+    </form>
+
+    <h2>Add Exercises</h2>
+    <p>Use /api/users/:_id/exercises</p>
+    <form action="/api/users/PUT_USER_ID_HERE/exercises" method="post">
+      <input type="text" name="description" placeholder="description" required />
+      <input type="number" name="duration" placeholder="duration in mins" required />
+      <input type="text" name="date" placeholder="yyyy-mm-dd" />
+      <button type="submit">Add Exercise</button>
+    </form>
+
+    <h2>Get User's Exercise Log</h2>
+    <p>/api/users/:_id/logs?[from][&to][&limit]</p>
+    <p>Example: /api/users/123/logs?from=2026-01-01&to=2026-12-31&limit=2</p>
+  </body>
+</html>
